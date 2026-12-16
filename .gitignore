@@ -1,0 +1,16 @@
+# secrets
+.env
+
+# python
+venv/
+__pycache__/
+*.pyc
+
+# node / angular
+node_modules/
+dist/
+.angular/
+
+# editor / OS
+.vscode/
+.DS_Store
